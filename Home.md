@@ -1,4 +1,4 @@
-This is a utility to automate the day to day monitoring of a NVIDIA mining. It monitors the utilization of the GPUs and takes appropriate action if issues are detected. Most settings are configurable and most actions are optional. Read the notes in the config file for more details.
+This is a utility to automate the day to day monitoring of a NVIDIA mining rig. It monitors the utilization of the GPUs and takes appropriate action if issues are detected. Most settings are configurable and most actions are optional. Read the notes in the config file for more details.
 
 Standard work flow.
 

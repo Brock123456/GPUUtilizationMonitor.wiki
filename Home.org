@@ -15,7 +15,8 @@ The application has the ability to send out notifications if required. It requir
 
 TODO:
 Add error trapping. This is a BETA so I want to see the errors. Adding error traping is on my short list of things to change.
-
+Add more then the last strike to notifications.
+Add notification for miner restart.
 Add the ability to take a screen shot of a given screen name and save it to a share. I am planning on displaying these via a simple html page to make it easy to check the status of my miners.
 
 If you find this program useful donations are appreciated.

@@ -1,4 +1,4 @@
-This is a utility to automate the day to day monitoring of an NVIDIA mining rig. It monitors the utilization of the GPUs and takes appropriate action if issues are detected. Most settings are configurable and most actions are optional. All actions can be enabled or disabled in the config.
+This is a utility to automate the day to day monitoring of an NVIDIA mining rig. It monitors the utilization of the GPUs and takes appropriate action and/or sends notifications if issues are detected. The program is independent of the miner application and should function with command line and GUI applications. Most settings are configurable and most actions are optional. All actions can be enabled or disabled in the config.
 
 Settings:
 -The Number of GPUS.
@@ -11,21 +11,6 @@ Settings:
 -Settings to send emails. Needs a gmail account to send from and any email to receive to
 -Path to save a screen shot before the computer restarts. This is helpful for trouble shooting.
 -URL to validate internet connection. If an issue is detected it will validate the internet is up or pool depending on URL before counting it as a strike.
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 If you find this program useful donations are appreciated.
 
